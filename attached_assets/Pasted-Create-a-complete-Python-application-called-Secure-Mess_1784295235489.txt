@@ -1,0 +1,94 @@
+Create a complete Python application called "Secure Message Encryption and Steganography".
+
+Project goal:
+Develop a desktop application that allows users to encrypt messages, hide them inside an image, extract them, and decrypt them.
+
+Requirements:
+
+1. Use Python 3.
+
+2. Build a graphical user interface using Tkinter.
+
+3. Use the cryptography library (Fernet) for strong encryption.
+
+4. Use the stegano library (LSB steganography) to hide encrypted messages inside PNG images.
+
+5. The application must include:
+   - Generate Encryption Key
+   - Save Key to a file
+   - Load Existing Key
+   - Encrypt Message
+   - Hide Encrypted Message Inside Image
+   - Save New Image
+   - Extract Hidden Message From Image
+   - Decrypt Message
+   - Copy Results to Clipboard
+   - Clear All Fields
+
+6. Interface design:
+   - Modern clean UI
+   - Dark mode
+   - Responsive layout
+   - Arabic and English language support
+   - Buttons with icons if possible
+   - Progress messages
+   - Success and error dialogs
+
+7. Input validation:
+   - Check if image exists.
+   - Accept PNG images only.
+   - Handle invalid keys.
+   - Handle missing hidden messages.
+   - Prevent crashes.
+
+8. File structure:
+
+project/
+│
+├── main.py
+├── gui.py
+├── crypto_utils.py
+├── steganography.py
+├── key_manager.py
+├── requirements.txt
+├── README.md
+└── assets/
+
+9. requirements.txt must include:
+cryptography
+stegano
+Pillow
+
+10. README.md must explain:
+- Installation
+- Running
+- Generating keys
+- Encrypting
+- Hiding messages
+- Extracting messages
+- Decrypting
+- Example screenshots placeholder
+
+11. The code must be fully documented with comments.
+
+12. Follow PEP8 coding standards.
+
+13. The project must run immediately after:
+pip install -r requirements.txt
+python main.py
+
+14. Add a menu bar with:
+File
+Tools
+Help
+About
+
+15. Include exception handling throughout the application.
+
+16. Use object-oriented programming.
+
+17. The application should be professional enough for a university graduation or programming project.
+
+18. Make the code modular and easy to maintain.
+
+Generate all source code files completely.
