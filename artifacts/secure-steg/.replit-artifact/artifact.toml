@@ -1,0 +1,27 @@
+kind = "web"
+previewPath = "/"
+title = "Secure Message Encryption & Steganography"
+version = "1.0.0"
+id = "artifacts/secure-steg"
+router = "path"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 20768
+
+[services.development]
+run = "pnpm --filter @workspace/secure-steg run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/secure-steg", "run", "build" ]
+serve = "static"
+publicDir = "artifacts/secure-steg/dist/public"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20768"
+BASE_PATH = "/"
