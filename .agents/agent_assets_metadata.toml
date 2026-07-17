@@ -1,0 +1,8 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "yc1uOdJnJ5sy3mzqfl1ze"
+uri = "file://SecureMessageApp.zip"
+type = "unspecified"
+title = "SecureMessageApp.zip"
